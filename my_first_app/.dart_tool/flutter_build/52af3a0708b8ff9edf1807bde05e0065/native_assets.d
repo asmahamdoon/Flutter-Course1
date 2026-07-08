@@ -1,0 +1,1 @@
+ C:\\Users\\USER\\Desktop\\New\ folder\\Git\ Hub\ repository\\Flutter-Course1\\my_first_app\\.dart_tool\\flutter_build\\52af3a0708b8ff9edf1807bde05e0065\\native_assets.yaml: 
