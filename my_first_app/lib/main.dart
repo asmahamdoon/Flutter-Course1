@@ -30,15 +30,13 @@ class MyApp extends StatelessWidget {
             itemBuilder: (context, i) {
               return Container(
                 height: 100,
-                color: const Color.fromARGB(255, 247, 204, 15),
+                color: i.isEven ? Colors.blue : Colors.green,
                   child: Text(employeee[i],
                   textAlign: TextAlign.center,
                     style: TextStyle(fontSize: 20, color: Colors.white),
                   ),
               );
             }
-              
-            
           ),
         ),
       ),
